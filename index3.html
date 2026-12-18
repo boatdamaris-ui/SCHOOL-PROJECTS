@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A - Order African Meals Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">A<span>.</span></div>
+  <nav><a href="#home">Home</a><a href="#menu">Menu</a><a href="#order">Order</a></nav>
+  <div><button id="darkBtn">🌙</button> <button id="cartBtn">🛒 <span id="cartCount">0</span></button></div>
+</header>
+
+<section id="home" class="hero">
+  <h1>Real African Meals,<br>Delivered Hot.</h1>
+  <p>Waakye, Jollof, Fufu, Banku , Eba and Okra, and more. Order in 1 minute.</p>
+  <a href="#menu" class="btn">See Menu</a>
+</section>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <input id="search" placeholder="Search waakye, jollof, fufu...">
+  <div class="filters">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="rice">Rice</button>
+    <button class="filter" data-filter="swallow">Swallow</button>
+    <button class="filter" data-filter="soup">Soups</button>
+  </div>
+  <div id="menuGrid" class="grid"></div>
+  <p class="total">Cart Total: GH₵ <span id="total">0</span></p>
+</section>
+
+<section>
+  <h2>What Customers Say</h2>
+  <p id="review"></p>
+  <button onclick="nextReview()">Next Review →</button>
+</section>
+
+<section id="order">
+  <h2>Place Your Order</h2>
+  <form id="orderForm">
+    <input id="name" placeholder="Your Name">
+    <input id="phone" placeholder="Phone Number">
+    <select id="meal"><option value="">Select Meal</option><option>Waakye</option><option>Jollof Rice</option><option>Fufu with Light Soup</option><option>Banku with Tilapia</option></select>
+    <textarea id="note" placeholder="Less pepper, extra meat..."></textarea>
+    <button class="btn" type="submit">Submit Order</button>
+    <p id="msg"></p>
+  </form>
+</section>
+
+<footer><p>© 2026 TASTE OF AFRICA - Order African Meals Online | Kumasi, Ghana</p></footer>
+<div id="toast"></div>
+<div id="cartDrawer"><h3>Your Cart</h3><div id="cartItems"></div><p><b>Total: GH₵ <span id="drawerTotal">0</span></b></p><button class="btn" onclick="checkoutWhatsApp()">Checkout on WhatsApp</button><button onclick="closeCart()">Close</button></div>
+<a href="https://wa.me/233500000000" target="_blank" id="whatsapp">💬</a>
+<button id="topBtn">↑</button>
+<script src="script.js"></script>
+<div id="toast"></div>
+<div id="cartDrawer">
+  <h3>Your Cart</h3>
+  <div id="cartItems"></div>
+  <p><b>Total: GH₵ <span id="drawerTotal">0</span></b></p>
+  <button class="btn" onclick="checkoutWhatsApp()">Checkout on WhatsApp</button>
+  <button onclick="closeCart()">Close</button>
+</div>
+<a href="https://wa.me/233500000000" target="_blank" id="whatsapp">💬</a>
+<button id="topBtn">↑</button>
+</body>
+</html>
