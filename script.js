@@ -1,10 +1,11 @@
 const meals=[
-{name:"Waakye Special",price:35,cat:"rice",img:"https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=600"},
-{name:"Jollof Rice + Chicken",price:45,cat:"rice",img:"https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600"},
-{name:"Fufu with Light Soup",price:50,cat:"swallow",img:"https://images.unsplash.com/photo-1547592180-85f173990554?w=600"},
-{name:"Banku with Tilapia",price:60,cat:"swallow",img:"https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=600"},
-{name:"Groundnut Soup",price:40,cat:"soup",img:"https://images.unsplash.com/photo-1547592166-23ac45744acd?w=600"},
-{name:"Palm Nut Soup",price:42,cat:"soup",img:"https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?w=600"}
+{name:"Waakye Special",price:35,cat:"rice",pop:true,img:"waakye special.jpeg"},
+{name:"Jollof Rice + Chicken",price:45,cat:"rice",img:"jollof and chicken.jpeg"},
+{name:"Fufu with Light Soup",price:50,cat:"swallow",pop:true,img:"fufu.jpeg"},
+{name:"Banku with Tilapia",price:60,cat:"swallow",img:"banku.jpeg"},
+{name:"Groundnut Soup and Rice Balls",price:40,cat:"soup",img:"omo tuo with groundnut soup.jpeg"},
+{name:"Palm Nut Soup",price:20,cat:"soup",img:"palm nut soup.jpeg"},
+{name:"Tuo Zaafi",price:45,cat:"swallow",img:"tuo zaafi.jpeg"}
 ];
 let cart=0,total=0;
 const grid=document.getElementById("menuGrid");
