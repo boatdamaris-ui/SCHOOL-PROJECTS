@@ -5,7 +5,15 @@ const meals=[
 {name:"Banku with Tilapia",price:60,cat:"swallow",img:"banku.jpeg"},
 {name:"Groundnut Soup and Rice Balls",price:40,cat:"soup",img:"omo tuo with groundnut soup.jpeg"},
 {name:"Palm Nut Soup",price:20,cat:"soup",img:"palm nut soup.jpeg"},
-{name:"Tuo Zaafi",price:45,cat:"swallow",img:"tuo zaafi.jpeg"}
+{name:"Tuo Zaafi",price:45,cat:"swallow",img:"tuo zaafi.jpeg"},
+{name:"Kenkey with Fish",price:30,cat:"swallow",img:"Kenkey.jpeg"},
+{name:"Fried Plantain with Beans",price:25,cat:"chew",img:"Beans.jpeg"},
+{name:"Eto with Egg",price:35,cat:"chew",img:"Eto.jpeg"},
+{name:"Ampesie with Tilapia",price:40,cat:"chew",img:"Ampesi.jpeg"},
+{name:"Akple with Okro stew",price:30,cat:"swallow",img:"akple.jpeg"},
+{name:"Akyeke with Fish",price:50,cat:"swallow",img:"akyeke.jpeg"},
+{name:"Aprapransa + crab",price:30,cat:"chew",img:"aprapransa.jpeg"},
+{name:"Kokonte with Groundnut Soup",price:35,cat:"swallow",img:"kokonte.jpeg"},
 ];
 let cart=0,total=0;
 const grid=document.getElementById("menuGrid");
