@@ -43,8 +43,8 @@ if(orderForm){ orderForm.onsubmit=e=>{ e.preventDefault(); const name=document.g
 function openCart(){ const d=document.getElementById("cartDrawer"); if(d) d.style.display="block"; updateCartUI(); }
 function closeCart(){ const d=document.getElementById("cartDrawer"); if(d) d.style.display="none"; }
 function checkoutWhatsApp(){ if(cartItems.length===0){ alert("Cart empty!"); return; } const text="Hello BƐDI BI! I want to order:\n"+cartItems.map(m=>"- "+m.name+" GH₵ "+m.price).join("\n")+"\nTotal: GH₵ "+total; window.open("https://wa.me/233244058073?text="+encodeURIComponent(text),"_blank"); }
-const reviews=["Eduane wei de3 3d3! - Ama","Fufu was so fresh, delivery fast - Kwame","Banku with tilapia be 10/10, a fi lick ma hand - Efua"]; let ri=0;
-function nextReview(){ const r=document.getElementById("review"); if(!r) return; r.textContent=reviews[ri]; ri=(ri+1)%reviews.length; }
+const reviews=[`<h3>Eduane wei de3 3d3! - Ama</h3>`, `<h3>Fufu was so fresh, delivery fast - Kwame</h3>`, `<h3>Banku with tilapia be 10/10, a fi lick ma hand - Efua</h3>`]; let ri=0;
+function nextReview(){ const r=document.getElementById("review"); if(!r) return; r.innerHTML=reviews[ri]; ri=(ri+1)%reviews.length; }
 if(document.getElementById("review")) nextReview();
 const topBtn=document.getElementById("topBtn"); if(topBtn) topBtn.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
 updateCartUI();
