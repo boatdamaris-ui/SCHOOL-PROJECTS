@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - BƐDI BI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="logo">BƐDI BI, ADUANE PA PAA!</div>
+<nav><a href="index.html">Home</a><a href="menu.html" class="active">Menu</a><a href="order.html">Order</a></nav>
+<div><button id="darkBtn">🌙</button><button onclick="openCart()">🛒 Cart (<span id="cartCount">0</span>)</button></div></header>
+
+<section>
+<h2>Our Menu</h2>
+<input id="search" placeholder="Search waakye, jollof, fufu...">
+<div class="filters">
+<button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="rice">Rice</button>
+<button class="filter" data-filter="swallow">Swallow</button>
+<button class="filter" data-filter="soup">Soups</button>
+<button class="filter" data-filter="chew">Chew</button>
+</div>
+<div id="menuGrid" class="grid"></div>
+<p class="total">Cart Total: GH₵ <span id="total">0</span></p>
+</section>
+
+<section class="info-section">
+<div>
+<h2>Visit Us</h2>
+<p><strong>Location:</strong> Osu, Accra, Ghana</p>
+<p><strong>Phone / WhatsApp:</strong> 024 405 8073</p>
+</div>
+<div>
+<h2>Opening Hours</h2>
+<p>Monday - Friday: 8:00 AM - 9:00 PM</p>
+<p>Saturday: 9:00 AM - 10:00 PM</p>
+<p>Sunday: 12:00 PM - 8:00 PM</p>
+</div>
+</section>
+
+<footer><p>© 2026 BƐDI BI! - Yɛn Fie Aduane | Osu, Accra | Open Mon - Sun</p></footer>
+<div id="toast"></div>
+<div id="cartDrawer"><h3>Your Cart</h3><div id="cartItems"></div><p><b>Total: GH₵ <span id="drawerTotal">0</span></b></p><button class="btn" onclick="checkoutWhatsApp()">Checkout on WhatsApp</button><button onclick="closeCart()">Close</button></div>
+<a href="https://wa.me/233244058073" target="_blank" id="whatsapp">💬</a>
+<button id="topBtn">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
